@@ -1,0 +1,7 @@
+Dealer onboarding involves platform integration, training, and compliance.
+OKRs should align with business goals and measurable outcomes.
+Product roadmaps include milestones, dependencies, and delivery timelines.
+Features should be broken into user stories with acceptance criteria.
+Sprint metrics include velocity, burndown, and team satisfaction.
+Retrospectives help teams reflect and improve continuously.
+Agile assistants can guide teams with reminders and rituals.
